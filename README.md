@@ -13,3 +13,4 @@
 
 Les modèles se téléchargent depuis Hugging Face au premier lancement.
 Toutes les données sont inventées. N'y mettez pas de données client.
+# mini-rag
