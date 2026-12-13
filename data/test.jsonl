@@ -1,0 +1,36 @@
+{"message": "Bonjour, le débit est catastrophique le soir", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Salut, le débit est catastrophique le soir", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Le débit est catastrophique le soir", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, le débit est catastrophique le soir", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car le débit est catastrophique le soir", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : le débit est catastrophique le soir", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"haute\"}"}
+{"message": "Bonjour, la box redémarre toute seule", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Salut, la box redémarre toute seule", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "La box redémarre toute seule", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, la box redémarre toute seule", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car la box redémarre toute seule", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : la box redémarre toute seule", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"haute\"}"}
+{"message": "Bonjour, la 5G ne s'affiche plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Salut, la 5G ne s'affiche plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "La 5G ne s'affiche plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, la 5G ne s'affiche plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car la 5G ne s'affiche plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : la 5G ne s'affiche plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"haute\"}"}
+{"message": "Bonjour, mon portable indique aucun service", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Salut, mon portable indique aucun service", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Mon portable indique aucun service", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, mon portable indique aucun service", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car mon portable indique aucun service", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : mon portable indique aucun service", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"haute\"}"}
+{"message": "Bonjour, le montant prélevé est faux", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Salut, le montant prélevé est faux", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Le montant prélevé est faux", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, le montant prélevé est faux", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car le montant prélevé est faux", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : le montant prélevé est faux", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"haute\"}"}
+{"message": "Bonjour, je n'ai pas reçu ma facture", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Salut, je n'ai pas reçu ma facture", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Je n'ai pas reçu ma facture", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, je n'ai pas reçu ma facture", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car je n'ai pas reçu ma facture", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : je n'ai pas reçu ma facture", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"haute\"}"}

@@ -1,0 +1,14 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Résultats d'entraînement et caches de modèles (lourds, régénérables)
+adaptateur-lora/
+.cache/
+*.safetensors
+*.bin
+
+# Fichiers locaux
+.env
+.DS_Store

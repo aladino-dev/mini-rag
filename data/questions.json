@@ -1,0 +1,10 @@
+[
+ {"q": "Le voyant de ma box est rouge, que faire ?", "section": "Box sans connexion internet"},
+ {"q": "Je n'ai plus d'accès au web chez moi depuis ce matin", "section": "Box sans connexion internet"},
+ {"q": "La connexion sans fil rame à l'étage", "section": "Wi-Fi lent dans le logement"},
+ {"q": "Mon portable ne capte plus rien", "section": "Pas de réseau mobile"},
+ {"q": "J'ai tapé trois fois un mauvais code sur mon téléphone", "section": "Carte SIM bloquée"},
+ {"q": "Où trouver le code PUK ?", "section": "Carte SIM bloquée"},
+ {"q": "On m'a prélevé une somme que je ne comprends pas", "section": "Contestation de facture"},
+ {"q": "Je veux être remboursé d'une option jamais demandée", "section": "Contestation de facture"}
+]

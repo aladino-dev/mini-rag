@@ -1,0 +1,108 @@
+{"message": "Urgent : le wifi est très lent dans la chambre", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"haute\"}"}
+{"message": "Bonjour, je demande un geste commercial", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, ma box affiche un voyant rouge", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Salut, ma facture a doublé ce mois-ci", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, le réseau mobile disparaît chez moi", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Ma carte SIM est bloquée", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, la connexion saute toutes les dix minutes", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : je veux comprendre les frais de mise en service", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"haute\"}"}
+{"message": "S'il vous plaît, j'ai été prélevé deux fois", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : la connexion saute toutes les dix minutes", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"haute\"}"}
+{"message": "Je vous contacte car une option payante a été ajoutée sans mon accord", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, mes SMS ne partent pas", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Salut, une option payante a été ajoutée sans mon accord", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : une option payante a été ajoutée sans mon accord", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"haute\"}"}
+{"message": "Bonjour, je veux comprendre les frais de mise en service", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car la fibre est coupée depuis hier", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, impossible de me connecter au réseau de la box", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je ne peux plus passer d'appels", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Je n'ai plus internet à la maison", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Salut, mes SMS ne partent pas", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car le wifi est très lent dans la chambre", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : mon téléphone ne capte plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"haute\"}"}
+{"message": "Urgent : je conteste des frais hors forfait", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"haute\"}"}
+{"message": "Urgent : je demande un geste commercial", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"haute\"}"}
+{"message": "Salut, mon téléphone ne capte plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Salut, ma carte SIM est bloquée", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car je n'ai plus internet à la maison", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, je demande un geste commercial", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Salut, la connexion saute toutes les dix minutes", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, ma facture a doublé ce mois-ci", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Ma box affiche un voyant rouge", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : ma carte SIM est bloquée", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"haute\"}"}
+{"message": "S'il vous plaît, je veux comprendre les frais de mise en service", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Salut, la fibre est coupée depuis hier", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, je ne peux plus passer d'appels", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "J'ai été prélevé deux fois", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, je conteste des frais hors forfait", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, je conteste des frais hors forfait", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Salut, je conteste des frais hors forfait", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : impossible de me connecter au réseau de la box", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"haute\"}"}
+{"message": "Salut, le wifi est très lent dans la chambre", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, je n'ai plus internet à la maison", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Salut, impossible de me connecter au réseau de la box", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car je conteste des frais hors forfait", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, le réseau mobile disparaît chez moi", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car le réseau mobile disparaît chez moi", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Je demande un geste commercial", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car la connexion saute toutes les dix minutes", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car impossible de me connecter au réseau de la box", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car j'ai été prélevé deux fois", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : le réseau mobile disparaît chez moi", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"haute\"}"}
+{"message": "La fibre est coupée depuis hier", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Une option payante a été ajoutée sans mon accord", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, j'ai été prélevé deux fois", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car ma box affiche un voyant rouge", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, ma facture a doublé ce mois-ci", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Je conteste des frais hors forfait", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Le wifi est très lent dans la chambre", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car ma carte SIM est bloquée", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, la fibre est coupée depuis hier", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, le wifi est très lent dans la chambre", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car ma facture a doublé ce mois-ci", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car je ne peux plus passer d'appels", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, on me demande le code PUK", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, ma box affiche un voyant rouge", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car je veux comprendre les frais de mise en service", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : je n'ai plus internet à la maison", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"haute\"}"}
+{"message": "Salut, ma box affiche un voyant rouge", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Salut, je n'ai plus internet à la maison", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Salut, je demande un geste commercial", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, mes SMS ne partent pas", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Le réseau mobile disparaît chez moi", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Je veux comprendre les frais de mise en service", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car mes SMS ne partent pas", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "La connexion saute toutes les dix minutes", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car mon téléphone ne capte plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Salut, le réseau mobile disparaît chez moi", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Je vous contacte car je demande un geste commercial", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : j'ai été prélevé deux fois", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"haute\"}"}
+{"message": "Urgent : mes SMS ne partent pas", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"haute\"}"}
+{"message": "Bonjour, on me demande le code PUK", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, ma carte SIM est bloquée", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, je n'ai plus internet à la maison", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, une option payante a été ajoutée sans mon accord", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, mon téléphone ne capte plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, le wifi est très lent dans la chambre", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : ma facture a doublé ce mois-ci", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"haute\"}"}
+{"message": "Mes SMS ne partent pas", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Impossible de me connecter au réseau de la box", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Salut, j'ai été prélevé deux fois", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, la fibre est coupée depuis hier", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, une option payante a été ajoutée sans mon accord", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Bonjour, mon téléphone ne capte plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : la fibre est coupée depuis hier", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"haute\"}"}
+{"message": "Je vous contacte car on me demande le code PUK", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, la connexion saute toutes les dix minutes", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Ma facture a doublé ce mois-ci", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, ma carte SIM est bloquée", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Salut, on me demande le code PUK", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Mon téléphone ne capte plus", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "S'il vous plaît, je ne peux plus passer d'appels", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "On me demande le code PUK", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : on me demande le code PUK", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"haute\"}"}
+{"message": "S'il vous plaît, impossible de me connecter au réseau de la box", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Urgent : ma box affiche un voyant rouge", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"haute\"}"}
+{"message": "Urgent : je ne peux plus passer d'appels", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"haute\"}"}
+{"message": "Salut, je veux comprendre les frais de mise en service", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
+{"message": "Salut, je ne peux plus passer d'appels", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
