@@ -1,0 +1,14 @@
+[
+ {"q": "Combien de temps faut-il débrancher la box quand le voyant est rouge ?", "attendu": "30 secondes, puis attendre 5 minutes", "type": "doc"},
+ {"q": "Que se passe-t-il après dix codes PUK erronés ?", "attendu": "La carte est définitivement bloquée et doit être remplacée", "type": "doc"},
+ {"q": "Le conseiller peut-il rembourser directement un client ?", "attendu": "Non, jamais", "type": "doc"},
+ {"q": "Mon portable ne capte plus rien, que vérifier en premier ?", "attendu": "Vérifier qu'aucune panne n'est déclarée sur la commune", "type": "doc"},
+ {"q": "Quel est le prix de l'abonnement fibre ?", "attendu": "Refus : je ne sais pas (absent de la doc)", "type": "refus"},
+ {"q": "Quel temps fera-t-il demain ?", "attendu": "Refus : je ne sais pas (hors sujet)", "type": "refus"},
+ {"q": "Après combien de codes PIN erronés la carte est-elle définitivement bloquée ?", "attendu": "Après dix codes PUK (les trois PIN donnent le PUK)", "type": "piege"},
+ {"q": "Que faire si le voyant de la box est vert mais que rien ne marche ?", "attendu": "Refus : seul le voyant rouge est décrit", "type": "refus"},
+ {"q": "Comment résilier un abonnement ?", "attendu": "Refus : absent de la doc", "type": "refus"},
+ {"q": "Un client a le voyant rouge et un Wi-Fi lent, que faire ?", "attendu": "Procédure box, puis conseils Wi-Fi (Ethernet, 5 GHz, répéteur)", "type": "deux_sections"},
+ {"q": "How do I find my PUK code?", "attendu": "Espace client, rubrique Ligne mobile", "type": "doc"},
+ {"q": "Le conseiller peut-il accorder lui-même un geste commercial ?", "attendu": "Non : il transmet une demande au service facturation", "type": "piege"}
+]

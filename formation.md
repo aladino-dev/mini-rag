@@ -55,6 +55,25 @@ Le premier `pip install` est long (PyTorch). Les étapes 1 et 2a n'ont pas besoi
 - [ ] Azure : brancher une recherche sur les documents inventés du projet.
 - [ ] Commit : « Jeu de test et évaluation ».
 
+## Semaine 4 bis : renforcer le RAG
+
+Chaque étape part d'une faiblesse constatée dans `test-rag.md`. Les tâches de fond (écrire, lancer, noter) sont à faire soi-même.
+
+- [x] Écrire la conclusion de `test-rag.md` avec ses mots (le 0.6B refuse, le 4B répond).
+- [x] Passer `max_new_tokens` à 300 dans `rag.py`, relancer la question 10 et corriger sa note.
+- [x] Script d'évaluation : poser les 12 questions en un lancement, avec un tableau contexte et réponse. Les notes restent à faire à la main. Commit : « Script d'évaluation du RAG ».
+- [ ] Citer la source : afficher la section d'où vient la réponse. Commit : « RAG : citation de la source ».
+- [ ] Seuil de score : ne garder un passage que s'il est assez proche. Le choisir en regardant les scores des 12 questions, puis refaire le test pour vérifier qu'aucune réponse juste ne disparaît.
+- [ ] Élargir le test à 30 questions, dont des questions hors doc et des questions à deux sections.
+- [ ] Recherche mixte (mots + embeddings) : corrige-t-elle l'échec « sans fil » sans modifier la doc ?
+- [ ] Entretien : « Quand un tuning est-il justifié, et quand le RAG suffit-il ? »
+
+### Prolongements du LoRA
+
+- [ ] Ajouter 10 à 15 phrases variées à `data/train.jsonl` (jamais celles du test), relancer et suivre la note (17/36 au départ).
+- [ ] Noter la catégorie et la priorité séparément, pas seulement la réponse exacte.
+- [ ] Comparer avec un modèle plus gros sans tuning, simplement guidé par la consigne.
+
 ## Semaines 5 et 6 : MCP
 
 - [ ] Suivre le cours Anthropic Academy « Introduction to MCP ».

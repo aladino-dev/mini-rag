@@ -23,6 +23,7 @@ python search.py --sans-modele          # hit@1 / hit@3 with TF-IDF, no model do
 python search.py                        # TF-IDF and embeddings
 python search.py "ma box clignote"      # top 3 chunks for one question (add --sans-modele for TF-IDF)
 python rag.py "Où trouver le code PUK ?"
+python evaluer_rag.py                   # asks the 12 questions of data/test_rag.json (about 3 min); grading is manual
 python finetune.py --rapide             # 20 training steps, smoke test
 python finetune.py                      # 250 steps
 ```
@@ -35,7 +36,7 @@ The scripts form a pipeline, each importing from the one before:
 
 - `chunking.py` defines `DOC` (`data/procedures.md`) and `STRATEGIES`. Every chunk is a `{"section", "text"}` dict.
 - `search.py` provides the two retrievers, `tfidf` and `dense`, which share the signature `(docs, queries) -> (doc_vectors, query_vectors)` and return normalized vectors, so `rank` uses a dot product as cosine similarity. It also runs the evaluation.
-- `rag.py` uses `dense` retrieval over the `sections` strategy and passes the text of the top 2 chunks (`[:2]`) to Qwen3-4B, with `enable_thinking=False` and `max_new_tokens=150`. Qwen3-4B is about 8 GB to download; Qwen3-0.6B (about 1.5 GB) refuses to answer most questions even when the context contains the answer. `test-rag.md` records the comparison.
+- `rag.py` uses `dense` retrieval over the `sections` strategy and passes the text of the top 2 chunks (`[:2]`) to Qwen3-4B, with `enable_thinking=False` and `max_new_tokens=300`. Qwen3-4B is about 8 GB to download; Qwen3-0.6B (about 1.5 GB) refuses to answer most questions even when the context contains the answer. `test-rag.md` records the comparison. The logic lives in `charger_llm()` and `repondre()`, which `evaluer_rag.py` reuses to load the model once.
 - `finetune.py` is independent of retrieval: it trains a LoRA adapter on SmolLM2-135M-Instruct to turn a customer message into JSON `{categorie, priorite}`, and evaluates on `data/test.jsonl` before and after.
 
 ## Things that are easy to break
