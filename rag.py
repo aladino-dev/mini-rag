@@ -17,7 +17,7 @@ def main():
     question = sys.argv[1] if len(sys.argv) > 1 else "Où trouver le code PUK ?"
     chunks = STRATEGIES["sections"](DOC.read_text(encoding="utf-8"))
     order, _ = rank(dense, chunks, [question])
-    context = "\n\n".join(chunks[i]["text"] for i in order[0][:1])
+    context = "\n\n".join(chunks[i]["text"] for i in order[0][:2])
 
     messages = [
         {
