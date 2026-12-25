@@ -106,3 +106,6 @@
 {"message": "Urgent : je ne peux plus passer d'appels", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"haute\"}"}
 {"message": "Salut, je veux comprendre les frais de mise en service", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
 {"message": "Salut, je ne peux plus passer d'appels", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"normale\"}"}
+{"message": "Mon internet coupe quand il pleut", "reponse": "{\"categorie\": \"internet\", \"priorite\": \"normale\"}"}
+{"message": "Je ne reçois aucun appel depuis hier, c'est urgent", "reponse": "{\"categorie\": \"mobile\", \"priorite\": \"haute\"}"}
+{"message": "Le total de ce mois me paraît bizarre", "reponse": "{\"categorie\": \"facture\", \"priorite\": \"normale\"}"}
