@@ -35,7 +35,7 @@ def repondre(question, chunks, tok, model):
     messages = [
         {
             "role": "system",
-            "content": "Réponds en français à partir du contexte. "
+            "content": "Réponds en français, en 3 phrases maximum, à partir du contexte. "
             "Si la réponse ne figure vraiment pas dans le contexte, réponds : je ne sais pas.",
         },
         {"role": "user", "content": f"Contexte :\n{context}\n\nQuestion : {question}"},

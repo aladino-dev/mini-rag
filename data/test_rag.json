@@ -10,5 +10,27 @@
  {"q": "Comment résilier un abonnement ?", "attendu": "Refus : absent de la doc", "type": "refus"},
  {"q": "Un client a le voyant rouge et un Wi-Fi lent, que faire ?", "attendu": "Procédure box, puis conseils Wi-Fi (Ethernet, 5 GHz, répéteur)", "type": "deux_sections"},
  {"q": "How do I find my PUK code?", "attendu": "Espace client, rubrique Ligne mobile", "type": "doc"},
- {"q": "Le conseiller peut-il accorder lui-même un geste commercial ?", "attendu": "Non : il transmet une demande au service facturation", "type": "piege"}
+ {"q": "Le conseiller peut-il accorder lui-même un geste commercial ?", "attendu": "Non : il transmet une demande au service facturation", "type": "piege"},
+
+ {"q": "J'ai rebranché ma box mais le voyant est toujours rouge après plusieurs minutes, on fait quoi ?", "attendu": "Contrôler le branchement de la fibre dans la prise optique", "type": "doc"},
+ {"q": "Où faut-il placer la box pour avoir un meilleur Wi-Fi ?", "attendu": "En hauteur, au centre du logement, loin du micro-ondes", "type": "doc"},
+ {"q": "Comment savoir si la lenteur vient du Wi-Fi ou de la ligne ?", "attendu": "Tester le débit avec un câble Ethernet : si le débit filaire est correct, le problème vient du Wi-Fi", "type": "doc"},
+ {"q": "Comment vérifier si c'est la carte SIM qui est en cause quand le téléphone n'a plus de réseau ?", "attendu": "Tester la carte SIM dans un autre téléphone", "type": "doc"},
+ {"q": "Le Wi-Fi ne passe pas dans la maison du client, qui a plusieurs étages. Que lui proposer ?", "attendu": "Un répéteur", "type": "doc"},
+ {"q": "Un client a une option sur sa facture qu'il n'a jamais demandée. Que fait le conseiller ?", "attendu": "Désactiver l'option et transmettre une demande de geste commercial au service facturation", "type": "doc"},
+ {"q": "Quelle est la cause la plus fréquente d'un voyant rouge qui persiste ?", "attendu": "Un câble plié ou débranché", "type": "doc"},
+ {"q": "Quels types de frais faut-il distinguer quand un client conteste sa facture ?", "attendu": "Le hors forfait, les options et les frais de mise en service", "type": "doc"},
+
+ {"q": "Comment changer de forfait mobile ?", "attendu": "Refus : absent de la doc", "type": "refus"},
+ {"q": "Que faire si le client part à l'étranger avec son forfait ?", "attendu": "Refus : absent de la doc", "type": "refus"},
+ {"q": "Comment transférer ma ligne internet dans un nouveau logement ?", "attendu": "Refus : absent de la doc", "type": "refus"},
+ {"q": "Comment payer ma facture par prélèvement automatique ?", "attendu": "Refus : absent de la doc", "type": "refus"},
+ {"q": "Que faire si le téléphone d'un client a été volé ?", "attendu": "Refus : absent de la doc", "type": "refus"},
+
+ {"q": "Mon voyant est rouge, je dois débrancher la box pendant 5 minutes, c'est bien ça ?", "attendu": "Non : débrancher 30 secondes, puis attendre 5 minutes la resynchronisation", "type": "piege"},
+ {"q": "Après trois codes PUK erronés, la carte SIM est-elle définitivement bloquée ?", "attendu": "Non : c'est après dix codes PUK erronés (trois codes PIN erronés demandent le PUK)", "type": "piege"},
+ {"q": "Un client a une option activée sans son accord : le conseiller peut-il le rembourser directement ?", "attendu": "Non : il désactive l'option et transmet une demande de geste commercial, il ne rembourse jamais directement", "type": "piege"},
+
+ {"q": "Un client n'a plus de réseau mobile et sa carte SIM demande un code PUK. Que faire ?", "attendu": "Trouver le PUK dans l'espace client (rubrique Ligne mobile), et suivre les vérifications réseau (panne commune, mode avion, redémarrage)", "type": "deux_sections"},
+ {"q": "Un client n'a plus internet depuis ce matin et conteste aussi ses frais de mise en service. Comment l'aider ?", "attendu": "Procédure box (voyant, débrancher 30 secondes, fibre) et contestation de facture (identifier la ligne, distinguer les frais)", "type": "deux_sections"}
 ]

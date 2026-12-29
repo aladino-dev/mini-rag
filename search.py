@@ -46,6 +46,18 @@ def dense(docs, queries):
     return enc(docs, "passage: "), enc(queries, "query: ")
 
 
+def mixte(docs, queries, poids=0.5):
+    """Recherche mixte : mots (TF-IDF) et sens (embeddings) en un seul score.
+
+    On colle les deux vecteurs bout à bout, chacun pondéré par la racine de son poids.
+    Le produit scalaire donne alors : poids * cosinus_mots + (1 - poids) * cosinus_sens.
+    """
+    dm, qm = tfidf(docs, queries)
+    ds, qs = dense(docs, queries)
+    a, b = np.sqrt(poids), np.sqrt(1 - poids)
+    return np.hstack([a * dm, b * ds]), np.hstack([a * qm, b * qs])
+
+
 def rank(method, chunks, queries):
     d, q = method([c["text"] for c in chunks], queries)
     scores = q @ d.T  # vecteurs normalisés : produit scalaire = similarité cosinus
@@ -57,6 +69,7 @@ def main():
     methods = {"tfidf": tfidf}
     if "--sans-modele" not in sys.argv:
         methods["embeddings"] = dense
+        methods["mixte"] = mixte
     text = DOC.read_text(encoding="utf-8")
 
     if args:

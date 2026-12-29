@@ -62,11 +62,15 @@ Chaque étape part d'une faiblesse constatée dans `test-rag.md`. Les tâches de
 - [x] Écrire la conclusion de `test-rag.md` avec ses mots (le 0.6B refuse, le 4B répond).
 - [x] Passer `max_new_tokens` à 300 dans `rag.py`, relancer la question 10 et corriger sa note.
 - [x] Script d'évaluation : poser les 12 questions en un lancement, avec un tableau contexte et réponse. Les notes restent à faire à la main. Commit : « Script d'évaluation du RAG ».
-- [ ] Citer la source : afficher la section d'où vient la réponse. Commit : « RAG : citation de la source ».
-- [ ] Seuil de score : ne garder un passage que s'il est assez proche. Le choisir en regardant les scores des 12 questions, puis refaire le test pour vérifier qu'aucune réponse juste ne disparaît.
-- [ ] Élargir le test à 30 questions, dont des questions hors doc et des questions à deux sections.
+- [x] Citer la source : afficher la section d'où vient la réponse. Commit : « RAG : citation de la source ».
+- [x] Seuil de score : ne garder un passage que s'il est assez proche. Le choisir en regardant les scores des 12 questions, puis refaire le test pour vérifier qu'aucune réponse juste ne disparaît.
+  Résultat de l'expérience : aucun seuil ne sépare les cas. Le 1er passage score de 0.85 à 0.91 pour les questions de la doc et de 0.79 à 0.88 pour celles à refuser (voyant vert 0.88, résilier 0.86). Le score mesure la ressemblance avec la question, pas la présence de la réponse. Seuil non retenu : c'est le modèle qui juge s'il peut répondre.
+- [x] Écart entre le 1er et le 2e score (`ecart_scores.py`) : il aide à repérer les refus, sans remplacer le modèle.
+  Résultat : les 3 plus petits écarts (moins de 0.015) sont des refus, et aucun refus n'a un écart au-dessus de 0.046. Entre les deux, refus, questions de la doc et questions à deux sections se mélangent. Un petit écart donne plus de travail au modèle : un modèle faible y refuse à tort (0.6B) ou y invente (4B, client à l'étranger, écart 0.011).
+- [x] Élargir le test à 30 questions, dont des questions hors doc et des questions à deux sections.
+  Résultat avec la consigne « 3 phrases maximum » : la question 30 n'est plus coupée, mais 2 refus sur 9 sont ratés (voyant vert, client à l'étranger). Consigne gardée telle quelle, les refus sont à surveiller.
 - [ ] Recherche mixte (mots + embeddings) : corrige-t-elle l'échec « sans fil » sans modifier la doc ?
-- [ ] Entretien : « Quand un tuning est-il justifié, et quand le RAG suffit-il ? »
+- [x] Entretien : « Quand un tuning est-il justifié, et quand le RAG suffit-il ? » Réponses dans `entretien.md`.
 
 ### Prolongements du LoRA
 

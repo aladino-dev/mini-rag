@@ -24,7 +24,7 @@ def main():
     for n, t in enumerate(tests, 1):
         passages, reponse = repondre(t["q"], chunks, tok, model)
         print(f"\n[{n}/{len(tests)}] ({t['type']}) {t['q']}")
-        print("  contexte :", " + ".join(p["section"] for p in passages))
+        print("  contexte :", " + ".join(f'{p["section"]} ({p["score"]:.2f})' for p in passages))       
         print("  attendu  :", t["attendu"])
         print("  réponse  :", " ".join(reponse.split()))
     print(f"\n{len(tests)} questions en {time.time() - debut:.0f} s")
